@@ -1,0 +1,14 @@
+# Only the files listed below are uploaded; everything else in the folder stays local.
+*
+
+!.gitignore
+!README.md
+!requirements.txt
+!geneticATC.py
+!experiments.py
+!make_case6.py
+
+!CASE0/
+!CASE0/*.csv
+!CASE6/
+!CASE6/*.csv
